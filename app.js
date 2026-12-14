@@ -3,7 +3,7 @@ const KEY = "lw_cfg", I18N = {
     title: "Last War 閃亮戰區", clock: "遊戲日: {d} (當地 {t} 換日)", search: "🔍 搜戰區...", settings: "⚙️ 設定",
     yst: "昨天", today: "今天", tmr: "明天", tagToday: "✨今天", tagTmr: "⏳明天", tagYst: "⏮昨天",
     modeCopy: "📋 複製打勾", modeEdit: "🎨 點選設輪替日", sumTitle: "📋 目標戰區總表 (Day {c}・共 {n} 區)",
-    noData: "Day {c} ({d}) 尚無名單", mapTitle: "🗺️ 賽季大地圖 #{i}", center: "👑 奪取區",
+    noData: "Day {c} ({d}) 尚無名單", mapTitle: "🗺️ 賽季大地圖 #{i}", center: "👑 掘金城",
     modalTitle: "賽季與輪替設定（遊戲每日 UTC+0 02:00 換日）", anchor: "基準日 (Day 0)",
     mapsLabel: "賽季大地圖（每行 8 區，依序：左上 中上 右上 左中 右中 左下 中下 右下）", save: "儲存", close: "關閉"
   },
