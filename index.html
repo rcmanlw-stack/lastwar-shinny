@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Last War Shiny Zones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sticky-top">
+    <header>
+      <span id="clock"></span>
+      <div class="tools">
+        <input type="search" id="search" inputmode="numeric" data-i18n-ph="search" oninput="findZone(this.value)" onkeydown="if(event.key==='Enter')findZone(this.value,true)">
+        <select id="lang-sel" onchange="setLang(this.value)">
+          <option value="zh-Hant">繁中</option>
+          <option value="zh-Hans">简中</option>
+          <option value="en">EN</option>
+          <option value="ja">日本語</option>
+        </select>
+        <button onclick="toggleEdit()" data-i18n="settings"></button>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button data-off="-1"><b data-i18n="yst"></b><small></small></button>
+      <button data-off="0" class="active"><b data-i18n="today"></b><small></small></button>
+      <button data-off="1"><b data-i18n="tmr"></b><small></small></button>
+    </nav>
+
+    <section id="summary"></section>
+  </div>
+
+  <div class="legend">
+    <div class="tags">
+      <span class="tag c-today" data-i18n="tagToday"></span>
+      <span class="tag c-tmr" data-i18n="tagTmr"></span>
+      <span class="tag c-yst" data-i18n="tagYst"></span>
+    </div>
+    <button id="mode-btn" onclick="toggleMode()"></button>
+  </div>
+
+  <main id="maps-list"></main>
+
+  <dialog id="modal">
+    <h3 data-i18n="modalTitle"></h3>
+    <label><span data-i18n="anchor"></span><input type="date" id="anchor"></label>
+    <label>Day 0<textarea id="d0"></textarea></label>
+    <label>Day 1<textarea id="d1"></textarea></label>
+    <label>Day 2<textarea id="d2"></textarea></label>
+    <label><span data-i18n="mapsLabel"></span><textarea id="maps" rows="4"></textarea></label>
+    <div class="actions">
+      <button onclick="save()" data-i18n="save"></button>
+      <button onclick="toggleEdit()" data-i18n="close"></button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
