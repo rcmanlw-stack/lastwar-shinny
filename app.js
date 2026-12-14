@@ -11,7 +11,7 @@ const KEY = "lw_cfg", I18N = {
     title: "Last War 闪亮战区", clock: "游戏日: {d} (当地 {t} 换日)", search: "🔍 搜战区...", settings: "⚙️ 设置",
     yst: "昨天", today: "今天", tmr: "明天", tagToday: "✨今天", tagTmr: "⏳明天", tagYst: "⏮昨天",
     modeCopy: "📋 复制打勾", modeEdit: "🎨 点选设轮替日", sumTitle: "📋 目标战区总表 (Day {c}・共 {n} 区)",
-    noData: "Day {c} ({d}) 暂无名单", mapTitle: "🗺️ 赛季大地图 #{i}", center: "👑 夺取区",
+    noData: "Day {c} ({d}) 暂无名单", mapTitle: "🗺️ 赛季大地图 #{i}", center: "👑 掘金城",
     modalTitle: "赛季与轮替设置（游戏每日 UTC+0 02:00 换日）", anchor: "基准日 (Day 0)",
     mapsLabel: "赛季大地图（每行 8 区，依序：左上 中上 右上 左中 右中 左下 中下 右下）", save: "保存", close: "关闭"
   },
@@ -19,7 +19,7 @@ const KEY = "lw_cfg", I18N = {
     title: "Last War Shiny Zones", clock: "Game Day: {d} (Reset {t})", search: "🔍 Zone #...", settings: "⚙️ Setup",
     yst: "Yesterday", today: "Today", tmr: "Tomorrow", tagToday: "✨Today", tagTmr: "⏳Tmrw", tagYst: "⏮Yest",
     modeCopy: "📋 Copy & Check", modeEdit: "🎨 Tap to Set Day", sumTitle: "📋 Target Zones (Day {c}・{n} total)",
-    noData: "No data for Day {c} ({d})", mapTitle: "🗺️ Season Map #{i}", center: "👑 Capitol",
+    noData: "No data for Day {c} ({d})", mapTitle: "🗺️ Season Map #{i}", center: "👑 Golden Palace",
     modalTitle: "Season & Rotation Setup (Reset 02:00 UTC)", anchor: "Anchor Date (Day 0)",
     mapsLabel: "Season Maps (8 zones/line: TL TC TR ML MR BL BC BR)", save: "Save", close: "Close"
   },
@@ -27,7 +27,7 @@ const KEY = "lw_cfg", I18N = {
     title: "Last War 輝き任務戦区", clock: "ゲーム日: {d} (現地 {t} 更新)", search: "🔍 戦区検索...", settings: "⚙️ 設定",
     yst: "昨日", today: "今日", tmr: "明日", tagToday: "✨今日", tagTmr: "⏳明日", tagYst: "⏮昨日",
     modeCopy: "📋 コピー＆済", modeEdit: "🎨 タップで曜日設定", sumTitle: "📋 対象戦区一覧 (Day {c}・計 {n} 戦区)",
-    noData: "Day {c} ({d}) のデータなし", mapTitle: "🗺️ シーズンマップ #{i}", center: "👑 争奪エリア",
+    noData: "Day {c} ({d}) のデータなし", mapTitle: "🗺️ シーズンマップ #{i}", center: "👑 ゴールデンパレス",
     modalTitle: "シーズン＆ローテーション設定 (UTC 02:00 更新)", anchor: "基準日 (Day 0)",
     mapsLabel: "シーズンマップ (1行8戦区: 左上 中上 右上 左中 右中 左下 中下 右下)", save: "保存", close: "閉じる"
   }
