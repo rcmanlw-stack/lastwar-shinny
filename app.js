@@ -1,7 +1,7 @@
 const KEY = "lw_cfg", I18N = {
   "zh-Hant": {
     title: "Last War 閃亮戰區", clock: "遊戲日: {d} (當地 {t} 換日)", search: "🔍 搜戰區...", settings: "⚙️ 設定",
-    yst: "昨天", today: "今天", tmr: "明天", tagToday: "✨今天", tagTmr: "⏳明天", tagYst: "⏮昨天",
+    yst: "昨天", today: "今天", tmr: "明天", tagToday: "✨今日", tagTmr: "⏳明日", tagYst: "⏮昨日",
     modeCopy: "📋 複製打勾", modeEdit: "🎨 點選設輪替日", sumTitle: "📋 目標戰區總表 (Day {c}・共 {n} 區)",
     noData: "Day {c} ({d}) 尚無名單", mapTitle: "🗺️ 賽季大地圖 #{i}", center: "👑 掘金城",
     modalTitle: "賽季與輪替設定（遊戲每日 UTC+0 02:00 換日）", anchor: "基準日 (Day 0)",
